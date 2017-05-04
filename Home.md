@@ -3,8 +3,8 @@
 
 ## How to Create Git Access Token
 For a proper Git-Push-Deploy pipeline integration, you need to provide a _Personal Access Token_ to your Git account. In order to generate such, refer to the appropriate instruction based on used Git service:
-- [for GitHub](../Generating-Access-Token-on-GitHub)
-- [for GitLab](../Generating-Access-Token-on-GitLab)
+- [for GitHub](../Generating-Access-Token-on-GitHub/)
+- [for GitLab](../Generating-Access-Token-on-GitLab/)
 
 ## Known Installation Issues
 For Jelastic 4.9.5 version, you may face the following issues during add-on installation:
